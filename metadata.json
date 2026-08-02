@@ -1,0 +1,6 @@
+{
+  "name": "图片去水印工具 - AI Watermark Remover",
+  "description": "智能图片去水印与图像修复工具，支持鼠标涂抹指定区域、AI极速修复、本地即时处理与实时对比下载。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
